@@ -337,10 +337,4 @@ chargement du scénario (événement VERIF).
 
 ## Aide extérieure
 
-Claude (assistant IA d'Anthropic) a écrit, à partir de mes demandes, le code, les tests, les
-scénarios, le diagramme du pipeline et le texte de ce README.
-
-**J'ai réalisé moi-même :** le choix du sujet et des améliorations (MITRE ATT&CK, journal chaîné,
-section Limites), l'installation et l'exécution du projet sur ma machine Windows (tests
-automatiques, scénarios 1 et 2, export du journal) et le test de falsification du journal présenté dans
-« Mes essais ». J'ai étudié chaque fichier pour pouvoir l'expliquer.
+ documentation rédigés avec l'aide de Claude (IA d'Anthropic) ; 
