@@ -1,0 +1,11 @@
+{
+  "nom": "Cas F01 — deux tentatives sur le même fichier",
+  "description": "Vérification complémentaire du sujet : un seul fichier F01, deux tentatives de blocage, puis restauration.",
+  "profil": {
+    "identifiants": [],
+    "cookies": [],
+    "historique": []
+  },
+  "fichiers": ["F01"],
+  "cibles_blocage": ["F01", "F01"]
+}

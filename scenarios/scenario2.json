@@ -1,0 +1,15 @@
+{
+  "nom": "Scénario 2 — cookies absents, blocage répété",
+  "description": "La catégorie cookies est absente. F01 est visé deux fois : 3 tentatives, 2 changements réels.",
+  "profil": {
+    "identifiants": [
+      {"site": "boutique-fictive.test", "login": "client_demo"}
+    ],
+    "historique": [
+      "https://boutique-fictive.test/accueil",
+      "https://boutique-fictive.test/panier"
+    ]
+  },
+  "fichiers": ["F01", "F02", "F03"],
+  "cibles_blocage": ["F01", "F01", "F02"]
+}

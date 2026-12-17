@@ -1,0 +1,15 @@
+{
+  "nom": "Scénario 3 — historique absent, cible inconnue, blocage triple",
+  "description": "Historique absent. F02 visé trois fois, F09 n'existe pas, F04 visé une fois : 5 tentatives, 2 changements réels, 1 erreur.",
+  "profil": {
+    "identifiants": [
+      {"site": "universite-fictive.test", "login": "etudiant_demo"},
+      {"site": "cloud-fictif.test", "login": "demo.cloud"}
+    ],
+    "cookies": [
+      {"domaine": "universite-fictive.test", "nom": "session", "valeur": "xyz789-fictif"}
+    ]
+  },
+  "fichiers": ["F01", "F02", "F03", "F04"],
+  "cibles_blocage": ["F02", "F02", "F02", "F09", "F04"]
+}

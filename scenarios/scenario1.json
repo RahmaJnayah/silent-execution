@@ -1,0 +1,23 @@
+{
+  "nom": "Scénario 1 — profil complet",
+  "description": "Profil fictif complet, 5 fichiers fictifs, 3 blocages sur 3 fichiers différents.",
+  "profil": {
+    "identifiants": [
+      {"site": "banque-fictive.test", "login": "user_demo"},
+      {"site": "mail-fictif.test", "login": "demo.etudiant"},
+      {"site": "forum-fictif.test", "login": "pseudo_demo"}
+    ],
+    "cookies": [
+      {"domaine": "banque-fictive.test", "nom": "session", "valeur": "abc123-fictif"},
+      {"domaine": "mail-fictif.test", "nom": "pref_langue", "valeur": "fr"}
+    ],
+    "historique": [
+      "https://banque-fictive.test/accueil",
+      "https://mail-fictif.test/boite",
+      "https://forum-fictif.test/sujet/42",
+      "https://banque-fictive.test/virements"
+    ]
+  },
+  "fichiers": ["F01", "F02", "F03", "F04", "F05"],
+  "cibles_blocage": ["F01", "F03", "F05"]
+}

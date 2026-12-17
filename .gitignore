@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# Les journaux générés ne sont pas suivis, sauf l'exemple fourni.
+exports/journal_*
